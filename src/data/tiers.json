@@ -1,0 +1,1046 @@
+[
+  {
+    "provider": "openai",
+    "modelId": "gpt-6.3-astra",
+    "taskType": "chat",
+    "tier": 1,
+    "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "openai",
+    "modelId": "gpt-6.3-astra",
+    "taskType": "classification_extraction",
+    "tier": 1,
+    "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "openai",
+    "modelId": "gpt-6.3-astra",
+    "taskType": "summarisation",
+    "tier": 1,
+    "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "openai",
+    "modelId": "gpt-6.3-astra",
+    "taskType": "code_generation",
+    "tier": 1,
+    "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "openai",
+    "modelId": "gpt-6.3-astra",
+    "taskType": "rag_qa",
+    "tier": 1,
+    "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "openai",
+    "modelId": "gpt-6.3-astra",
+    "taskType": "agentic_multistep",
+    "tier": 1,
+    "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "anthropic",
+    "modelId": "claude-fable-5-2",
+    "taskType": "chat",
+    "tier": 1,
+    "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "anthropic",
+    "modelId": "claude-fable-5-2",
+    "taskType": "classification_extraction",
+    "tier": 1,
+    "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "anthropic",
+    "modelId": "claude-fable-5-2",
+    "taskType": "summarisation",
+    "tier": 1,
+    "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "anthropic",
+    "modelId": "claude-fable-5-2",
+    "taskType": "code_generation",
+    "tier": 1,
+    "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "anthropic",
+    "modelId": "claude-fable-5-2",
+    "taskType": "rag_qa",
+    "tier": 1,
+    "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "anthropic",
+    "modelId": "claude-fable-5-2",
+    "taskType": "agentic_multistep",
+    "tier": 1,
+    "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "anthropic",
+    "modelId": "claude-opus-5-5",
+    "taskType": "chat",
+    "tier": 1,
+    "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "anthropic",
+    "modelId": "claude-opus-5-5",
+    "taskType": "classification_extraction",
+    "tier": 1,
+    "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "anthropic",
+    "modelId": "claude-opus-5-5",
+    "taskType": "summarisation",
+    "tier": 1,
+    "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "anthropic",
+    "modelId": "claude-opus-5-5",
+    "taskType": "code_generation",
+    "tier": 1,
+    "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "anthropic",
+    "modelId": "claude-opus-5-5",
+    "taskType": "rag_qa",
+    "tier": 1,
+    "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "anthropic",
+    "modelId": "claude-opus-5-5",
+    "taskType": "agentic_multistep",
+    "tier": 1,
+    "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "google",
+    "modelId": "gemini-4-carbon",
+    "taskType": "chat",
+    "tier": 1,
+    "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "google",
+    "modelId": "gemini-4-carbon",
+    "taskType": "classification_extraction",
+    "tier": 1,
+    "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "google",
+    "modelId": "gemini-4-carbon",
+    "taskType": "summarisation",
+    "tier": 1,
+    "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "google",
+    "modelId": "gemini-4-carbon",
+    "taskType": "code_generation",
+    "tier": 1,
+    "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "google",
+    "modelId": "gemini-4-carbon",
+    "taskType": "rag_qa",
+    "tier": 1,
+    "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "google",
+    "modelId": "gemini-4-carbon",
+    "taskType": "agentic_multistep",
+    "tier": 1,
+    "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "openai",
+    "modelId": "gpt-6.2-sol",
+    "taskType": "chat",
+    "tier": 2,
+    "sourceUrl": "https://openai.com/api/pricing/",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 1 on classification_extraction due to structured schema reliability."
+  },
+  {
+    "provider": "openai",
+    "modelId": "gpt-6.2-sol",
+    "taskType": "classification_extraction",
+    "tier": 1,
+    "sourceUrl": "https://openai.com/api/pricing/",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 1 on classification_extraction due to structured schema reliability."
+  },
+  {
+    "provider": "openai",
+    "modelId": "gpt-6.2-sol",
+    "taskType": "summarisation",
+    "tier": 2,
+    "sourceUrl": "https://openai.com/api/pricing/",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 1 on classification_extraction due to structured schema reliability."
+  },
+  {
+    "provider": "openai",
+    "modelId": "gpt-6.2-sol",
+    "taskType": "code_generation",
+    "tier": 2,
+    "sourceUrl": "https://openai.com/api/pricing/",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 1 on classification_extraction due to structured schema reliability."
+  },
+  {
+    "provider": "openai",
+    "modelId": "gpt-6.2-sol",
+    "taskType": "rag_qa",
+    "tier": 2,
+    "sourceUrl": "https://openai.com/api/pricing/",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 1 on classification_extraction due to structured schema reliability."
+  },
+  {
+    "provider": "openai",
+    "modelId": "gpt-6.2-sol",
+    "taskType": "agentic_multistep",
+    "tier": 2,
+    "sourceUrl": "https://openai.com/api/pricing/",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 1 on classification_extraction due to structured schema reliability."
+  },
+  {
+    "provider": "anthropic",
+    "modelId": "claude-sonnet-5-5",
+    "taskType": "chat",
+    "tier": 2,
+    "sourceUrl": "https://www.anthropic.com/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 1 on classification_extraction due to structured schema reliability."
+  },
+  {
+    "provider": "anthropic",
+    "modelId": "claude-sonnet-5-5",
+    "taskType": "classification_extraction",
+    "tier": 1,
+    "sourceUrl": "https://www.anthropic.com/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 1 on classification_extraction due to structured schema reliability."
+  },
+  {
+    "provider": "anthropic",
+    "modelId": "claude-sonnet-5-5",
+    "taskType": "summarisation",
+    "tier": 2,
+    "sourceUrl": "https://www.anthropic.com/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 1 on classification_extraction due to structured schema reliability."
+  },
+  {
+    "provider": "anthropic",
+    "modelId": "claude-sonnet-5-5",
+    "taskType": "code_generation",
+    "tier": 2,
+    "sourceUrl": "https://www.anthropic.com/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 1 on classification_extraction due to structured schema reliability."
+  },
+  {
+    "provider": "anthropic",
+    "modelId": "claude-sonnet-5-5",
+    "taskType": "rag_qa",
+    "tier": 2,
+    "sourceUrl": "https://www.anthropic.com/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 1 on classification_extraction due to structured schema reliability."
+  },
+  {
+    "provider": "anthropic",
+    "modelId": "claude-sonnet-5-5",
+    "taskType": "agentic_multistep",
+    "tier": 2,
+    "sourceUrl": "https://www.anthropic.com/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 1 on classification_extraction due to structured schema reliability."
+  },
+  {
+    "provider": "google",
+    "modelId": "gemini-4-neon",
+    "taskType": "chat",
+    "tier": 2,
+    "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 1 on classification_extraction due to structured schema reliability."
+  },
+  {
+    "provider": "google",
+    "modelId": "gemini-4-neon",
+    "taskType": "classification_extraction",
+    "tier": 1,
+    "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 1 on classification_extraction due to structured schema reliability."
+  },
+  {
+    "provider": "google",
+    "modelId": "gemini-4-neon",
+    "taskType": "summarisation",
+    "tier": 2,
+    "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 1 on classification_extraction due to structured schema reliability."
+  },
+  {
+    "provider": "google",
+    "modelId": "gemini-4-neon",
+    "taskType": "code_generation",
+    "tier": 2,
+    "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 1 on classification_extraction due to structured schema reliability."
+  },
+  {
+    "provider": "google",
+    "modelId": "gemini-4-neon",
+    "taskType": "rag_qa",
+    "tier": 2,
+    "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 1 on classification_extraction due to structured schema reliability."
+  },
+  {
+    "provider": "google",
+    "modelId": "gemini-4-neon",
+    "taskType": "agentic_multistep",
+    "tier": 2,
+    "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 1 on classification_extraction due to structured schema reliability."
+  },
+  {
+    "provider": "mistral",
+    "modelId": "mistral-large-4",
+    "taskType": "chat",
+    "tier": 2,
+    "sourceUrl": "https://mistral.ai/pricing",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "mistral",
+    "modelId": "mistral-large-4",
+    "taskType": "classification_extraction",
+    "tier": 2,
+    "sourceUrl": "https://mistral.ai/pricing",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "mistral",
+    "modelId": "mistral-large-4",
+    "taskType": "summarisation",
+    "tier": 2,
+    "sourceUrl": "https://mistral.ai/pricing",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "mistral",
+    "modelId": "mistral-large-4",
+    "taskType": "code_generation",
+    "tier": 2,
+    "sourceUrl": "https://mistral.ai/pricing",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "mistral",
+    "modelId": "mistral-large-4",
+    "taskType": "rag_qa",
+    "tier": 2,
+    "sourceUrl": "https://mistral.ai/pricing",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "mistral",
+    "modelId": "mistral-large-4",
+    "taskType": "agentic_multistep",
+    "tier": 2,
+    "sourceUrl": "https://mistral.ai/pricing",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "deepseek",
+    "modelId": "deepseek-v4-pro",
+    "taskType": "chat",
+    "tier": 2,
+    "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "deepseek",
+    "modelId": "deepseek-v4-pro",
+    "taskType": "classification_extraction",
+    "tier": 2,
+    "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "deepseek",
+    "modelId": "deepseek-v4-pro",
+    "taskType": "summarisation",
+    "tier": 2,
+    "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "deepseek",
+    "modelId": "deepseek-v4-pro",
+    "taskType": "code_generation",
+    "tier": 2,
+    "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "deepseek",
+    "modelId": "deepseek-v4-pro",
+    "taskType": "rag_qa",
+    "tier": 2,
+    "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "deepseek",
+    "modelId": "deepseek-v4-pro",
+    "taskType": "agentic_multistep",
+    "tier": 2,
+    "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "provider": "groq",
+    "modelId": "llama-3.3-70b-versatile",
+    "taskType": "chat",
+    "tier": 2,
+    "sourceUrl": "https://groq.com/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Rated Tier 3 on code_generation and agentic_multistep for multi-step tool reliability."
+  },
+  {
+    "provider": "groq",
+    "modelId": "llama-3.3-70b-versatile",
+    "taskType": "classification_extraction",
+    "tier": 2,
+    "sourceUrl": "https://groq.com/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Rated Tier 3 on code_generation and agentic_multistep for multi-step tool reliability."
+  },
+  {
+    "provider": "groq",
+    "modelId": "llama-3.3-70b-versatile",
+    "taskType": "summarisation",
+    "tier": 2,
+    "sourceUrl": "https://groq.com/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Rated Tier 3 on code_generation and agentic_multistep for multi-step tool reliability."
+  },
+  {
+    "provider": "groq",
+    "modelId": "llama-3.3-70b-versatile",
+    "taskType": "code_generation",
+    "tier": 3,
+    "sourceUrl": "https://groq.com/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Rated Tier 3 on code_generation and agentic_multistep for multi-step tool reliability."
+  },
+  {
+    "provider": "groq",
+    "modelId": "llama-3.3-70b-versatile",
+    "taskType": "rag_qa",
+    "tier": 2,
+    "sourceUrl": "https://groq.com/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Rated Tier 3 on code_generation and agentic_multistep for multi-step tool reliability."
+  },
+  {
+    "provider": "groq",
+    "modelId": "llama-3.3-70b-versatile",
+    "taskType": "agentic_multistep",
+    "tier": 3,
+    "sourceUrl": "https://groq.com/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Rated Tier 3 on code_generation and agentic_multistep for multi-step tool reliability."
+  },
+  {
+    "provider": "openai",
+    "modelId": "gpt-6.1-terra",
+    "taskType": "chat",
+    "tier": 3,
+    "sourceUrl": "https://openai.com/api/pricing/",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 2 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "openai",
+    "modelId": "gpt-6.1-terra",
+    "taskType": "classification_extraction",
+    "tier": 2,
+    "sourceUrl": "https://openai.com/api/pricing/",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 2 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "openai",
+    "modelId": "gpt-6.1-terra",
+    "taskType": "summarisation",
+    "tier": 2,
+    "sourceUrl": "https://openai.com/api/pricing/",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 2 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "openai",
+    "modelId": "gpt-6.1-terra",
+    "taskType": "code_generation",
+    "tier": 3,
+    "sourceUrl": "https://openai.com/api/pricing/",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 2 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "openai",
+    "modelId": "gpt-6.1-terra",
+    "taskType": "rag_qa",
+    "tier": 3,
+    "sourceUrl": "https://openai.com/api/pricing/",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 2 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "openai",
+    "modelId": "gpt-6.1-terra",
+    "taskType": "agentic_multistep",
+    "tier": 3,
+    "sourceUrl": "https://openai.com/api/pricing/",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 2 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "google",
+    "modelId": "gemini-4-hydrogen",
+    "taskType": "chat",
+    "tier": 3,
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 2 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "google",
+    "modelId": "gemini-4-hydrogen",
+    "taskType": "classification_extraction",
+    "tier": 2,
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 2 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "google",
+    "modelId": "gemini-4-hydrogen",
+    "taskType": "summarisation",
+    "tier": 2,
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 2 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "google",
+    "modelId": "gemini-4-hydrogen",
+    "taskType": "code_generation",
+    "tier": 3,
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 2 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "google",
+    "modelId": "gemini-4-hydrogen",
+    "taskType": "rag_qa",
+    "tier": 3,
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 2 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "google",
+    "modelId": "gemini-4-hydrogen",
+    "taskType": "agentic_multistep",
+    "tier": 3,
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 2 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "mistral",
+    "modelId": "mistral-medium-3.5",
+    "taskType": "chat",
+    "tier": 3,
+    "sourceUrl": "https://mistral.ai/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 2 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "mistral",
+    "modelId": "mistral-medium-3.5",
+    "taskType": "classification_extraction",
+    "tier": 2,
+    "sourceUrl": "https://mistral.ai/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 2 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "mistral",
+    "modelId": "mistral-medium-3.5",
+    "taskType": "summarisation",
+    "tier": 2,
+    "sourceUrl": "https://mistral.ai/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 2 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "mistral",
+    "modelId": "mistral-medium-3.5",
+    "taskType": "code_generation",
+    "tier": 3,
+    "sourceUrl": "https://mistral.ai/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 2 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "mistral",
+    "modelId": "mistral-medium-3.5",
+    "taskType": "rag_qa",
+    "tier": 3,
+    "sourceUrl": "https://mistral.ai/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 2 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "mistral",
+    "modelId": "mistral-medium-3.5",
+    "taskType": "agentic_multistep",
+    "tier": 3,
+    "sourceUrl": "https://mistral.ai/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 2 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "deepseek",
+    "modelId": "deepseek-flash",
+    "taskType": "chat",
+    "tier": 3,
+    "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 2 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "deepseek",
+    "modelId": "deepseek-flash",
+    "taskType": "classification_extraction",
+    "tier": 2,
+    "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 2 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "deepseek",
+    "modelId": "deepseek-flash",
+    "taskType": "summarisation",
+    "tier": 2,
+    "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 2 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "deepseek",
+    "modelId": "deepseek-flash",
+    "taskType": "code_generation",
+    "tier": 3,
+    "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 2 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "deepseek",
+    "modelId": "deepseek-flash",
+    "taskType": "rag_qa",
+    "tier": 3,
+    "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 2 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "deepseek",
+    "modelId": "deepseek-flash",
+    "taskType": "agentic_multistep",
+    "tier": 3,
+    "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 2 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "groq",
+    "modelId": "llama-4-maverick",
+    "taskType": "chat",
+    "tier": 3,
+    "sourceUrl": "https://groq.com/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Demoted to Tier 4 on agentic_multistep; promoted to Tier 2 on classification_extraction."
+  },
+  {
+    "provider": "groq",
+    "modelId": "llama-4-maverick",
+    "taskType": "classification_extraction",
+    "tier": 2,
+    "sourceUrl": "https://groq.com/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Demoted to Tier 4 on agentic_multistep; promoted to Tier 2 on classification_extraction."
+  },
+  {
+    "provider": "groq",
+    "modelId": "llama-4-maverick",
+    "taskType": "summarisation",
+    "tier": 3,
+    "sourceUrl": "https://groq.com/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Demoted to Tier 4 on agentic_multistep; promoted to Tier 2 on classification_extraction."
+  },
+  {
+    "provider": "groq",
+    "modelId": "llama-4-maverick",
+    "taskType": "code_generation",
+    "tier": 3,
+    "sourceUrl": "https://groq.com/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Demoted to Tier 4 on agentic_multistep; promoted to Tier 2 on classification_extraction."
+  },
+  {
+    "provider": "groq",
+    "modelId": "llama-4-maverick",
+    "taskType": "rag_qa",
+    "tier": 3,
+    "sourceUrl": "https://groq.com/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Demoted to Tier 4 on agentic_multistep; promoted to Tier 2 on classification_extraction."
+  },
+  {
+    "provider": "groq",
+    "modelId": "llama-4-maverick",
+    "taskType": "agentic_multistep",
+    "tier": 4,
+    "sourceUrl": "https://groq.com/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Demoted to Tier 4 on agentic_multistep; promoted to Tier 2 on classification_extraction."
+  },
+  {
+    "provider": "openai",
+    "modelId": "gpt-6-luna",
+    "taskType": "chat",
+    "tier": 4,
+    "sourceUrl": "https://openai.com/api/pricing/",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 3 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "openai",
+    "modelId": "gpt-6-luna",
+    "taskType": "classification_extraction",
+    "tier": 3,
+    "sourceUrl": "https://openai.com/api/pricing/",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 3 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "openai",
+    "modelId": "gpt-6-luna",
+    "taskType": "summarisation",
+    "tier": 3,
+    "sourceUrl": "https://openai.com/api/pricing/",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 3 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "openai",
+    "modelId": "gpt-6-luna",
+    "taskType": "code_generation",
+    "tier": 4,
+    "sourceUrl": "https://openai.com/api/pricing/",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 3 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "openai",
+    "modelId": "gpt-6-luna",
+    "taskType": "rag_qa",
+    "tier": 4,
+    "sourceUrl": "https://openai.com/api/pricing/",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 3 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "openai",
+    "modelId": "gpt-6-luna",
+    "taskType": "agentic_multistep",
+    "tier": 4,
+    "sourceUrl": "https://openai.com/api/pricing/",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 3 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "anthropic",
+    "modelId": "claude-haiku-5-5",
+    "taskType": "chat",
+    "tier": 4,
+    "sourceUrl": "https://www.anthropic.com/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 3 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "anthropic",
+    "modelId": "claude-haiku-5-5",
+    "taskType": "classification_extraction",
+    "tier": 3,
+    "sourceUrl": "https://www.anthropic.com/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 3 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "anthropic",
+    "modelId": "claude-haiku-5-5",
+    "taskType": "summarisation",
+    "tier": 3,
+    "sourceUrl": "https://www.anthropic.com/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 3 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "anthropic",
+    "modelId": "claude-haiku-5-5",
+    "taskType": "code_generation",
+    "tier": 4,
+    "sourceUrl": "https://www.anthropic.com/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 3 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "anthropic",
+    "modelId": "claude-haiku-5-5",
+    "taskType": "rag_qa",
+    "tier": 4,
+    "sourceUrl": "https://www.anthropic.com/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 3 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "anthropic",
+    "modelId": "claude-haiku-5-5",
+    "taskType": "agentic_multistep",
+    "tier": 4,
+    "sourceUrl": "https://www.anthropic.com/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 3 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "google",
+    "modelId": "gemini-3.1-flash-lite",
+    "taskType": "chat",
+    "tier": 4,
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 3 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "google",
+    "modelId": "gemini-3.1-flash-lite",
+    "taskType": "classification_extraction",
+    "tier": 3,
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 3 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "google",
+    "modelId": "gemini-3.1-flash-lite",
+    "taskType": "summarisation",
+    "tier": 3,
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 3 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "google",
+    "modelId": "gemini-3.1-flash-lite",
+    "taskType": "code_generation",
+    "tier": 4,
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 3 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "google",
+    "modelId": "gemini-3.1-flash-lite",
+    "taskType": "rag_qa",
+    "tier": 4,
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 3 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "google",
+    "modelId": "gemini-3.1-flash-lite",
+    "taskType": "agentic_multistep",
+    "tier": 4,
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 3 on classification_extraction and summarisation."
+  },
+  {
+    "provider": "mistral",
+    "modelId": "mistral-small-4",
+    "taskType": "chat",
+    "tier": 4,
+    "sourceUrl": "https://mistral.ai/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 3 on classification_extraction."
+  },
+  {
+    "provider": "mistral",
+    "modelId": "mistral-small-4",
+    "taskType": "classification_extraction",
+    "tier": 3,
+    "sourceUrl": "https://mistral.ai/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 3 on classification_extraction."
+  },
+  {
+    "provider": "mistral",
+    "modelId": "mistral-small-4",
+    "taskType": "summarisation",
+    "tier": 4,
+    "sourceUrl": "https://mistral.ai/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 3 on classification_extraction."
+  },
+  {
+    "provider": "mistral",
+    "modelId": "mistral-small-4",
+    "taskType": "code_generation",
+    "tier": 4,
+    "sourceUrl": "https://mistral.ai/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 3 on classification_extraction."
+  },
+  {
+    "provider": "mistral",
+    "modelId": "mistral-small-4",
+    "taskType": "rag_qa",
+    "tier": 4,
+    "sourceUrl": "https://mistral.ai/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 3 on classification_extraction."
+  },
+  {
+    "provider": "mistral",
+    "modelId": "mistral-small-4",
+    "taskType": "agentic_multistep",
+    "tier": 4,
+    "sourceUrl": "https://mistral.ai/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 3 on classification_extraction."
+  },
+  {
+    "provider": "groq",
+    "modelId": "llama-3.1-8b-instant",
+    "taskType": "chat",
+    "tier": 4,
+    "sourceUrl": "https://groq.com/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 3 on classification_extraction."
+  },
+  {
+    "provider": "groq",
+    "modelId": "llama-3.1-8b-instant",
+    "taskType": "classification_extraction",
+    "tier": 3,
+    "sourceUrl": "https://groq.com/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 3 on classification_extraction."
+  },
+  {
+    "provider": "groq",
+    "modelId": "llama-3.1-8b-instant",
+    "taskType": "summarisation",
+    "tier": 4,
+    "sourceUrl": "https://groq.com/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 3 on classification_extraction."
+  },
+  {
+    "provider": "groq",
+    "modelId": "llama-3.1-8b-instant",
+    "taskType": "code_generation",
+    "tier": 4,
+    "sourceUrl": "https://groq.com/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 3 on classification_extraction."
+  },
+  {
+    "provider": "groq",
+    "modelId": "llama-3.1-8b-instant",
+    "taskType": "rag_qa",
+    "tier": 4,
+    "sourceUrl": "https://groq.com/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 3 on classification_extraction."
+  },
+  {
+    "provider": "groq",
+    "modelId": "llama-3.1-8b-instant",
+    "taskType": "agentic_multistep",
+    "tier": 4,
+    "sourceUrl": "https://groq.com/pricing",
+    "checkedAt": "2026-12-16",
+    "judgmentNote": "Promoted to Tier 3 on classification_extraction."
+  }
+]
