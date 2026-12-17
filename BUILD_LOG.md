@@ -7,12 +7,12 @@
 **Stuck on:** Nothing blocking; still need to push to GitHub, deploy the skeleton to Vercel, and send 15+ customer interview outreach messages.
 **Tomorrow:** Verify green CI and live Vercel URL, send interview outreach, collect official pricing for 18+ models into `PRICING_SOURCES.md` and `src/data/prices.json`, build `MODEL_TIERS.md` and `src/data/tiers.json`, and implement base cost + tier-aware downgrade with tests.
 
-## Day 2 — YYYY-MM-DD
-**Hours worked:** 0
-**Shipped today:** TODO
-**Learned:** TODO
-**Stuck on:** TODO
-**Tomorrow:** TODO
+## Day 2 — 2026-12-17
+**Hours worked:** 2
+**Shipped today:** Collected verified official pricing for 20 models across 6 providers (`src/data/prices.json`, `PRICING_SOURCES.md`), built 120 task-specific quality tier placements (`src/data/tiers.json`, `MODEL_TIERS.md`), implemented the base cost and tier-aware downgrade selector (`src/engine/pricing.ts`, `src/engine/plan.ts`), and added 7 engine unit tests (`tests/engine-base.test.ts`, `TESTS.md`).
+**Learned:** DeepSeek currently consolidates into 2 active API models (`deepseek-v4-pro`, `deepseek-flash`) with Peak/Off-Peak pricing instead of a Batch API, and Groq Llama endpoints do not support prompt caching stacking with Batch—modeling `batchDiscountFactor` and `batchStacksWithCache` per model keeps the engine honest.
+**Stuck on:** Nothing technical; customer interviews still need to be conducted and logged in `CUSTOMER_CONVERSATIONS.md`.
+**Tomorrow:** Implement the full lever stack (caching, batch, routing, committed capacity) with the failing-first no-double-counting test, build the multi-line workload input form with schema-versioned `localStorage` persistence, and conduct Interviews 1 and 2.
 
 ## Day 3 — YYYY-MM-DD
 **Hours worked:** 0
